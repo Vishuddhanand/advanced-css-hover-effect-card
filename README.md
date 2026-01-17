@@ -25,7 +25,7 @@ When the user hovers over the card, the border animates, colors glow, and text s
 
 ---
 
-## 📂 Folder Structure
+## 📂 Folder Structure of Project
 ```plaintext
 advanced-css-hover-effect-card/
 │── index.html       # Main HTML structure
